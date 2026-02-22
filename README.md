@@ -79,4 +79,5 @@ flutter run
 
 ## 📄 License
 
-MIT License © 2026 1206dev
+[MIT license](https://github.com/1206dev/Flutter-Clean-Architecture-Base-Project-Bloc-Dio-GoRouter-GetIt-/blob/master/LICENSE) © 2026 1206dev
+
